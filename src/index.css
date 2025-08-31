@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Preline UI */
+@import "preline/variants.css"; 
+
+/* https://medium.com/@rkfarhansadik/install-preline-ui-on-react-with-vite-8ae80726c234 */
